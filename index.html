@@ -341,7 +341,7 @@
             <dl class="stats" aria-label="Quick facts">
               <div class="stat">
                 <dt class="stat-label">Projects built</dt>
-                <dd class="stat-num"><span data-count="6">6</span><span class="stat-suffix">+</span></dd>
+                <dd class="stat-num"><span data-count="5">5</span><span class="stat-suffix">+</span></dd>
               </div>
               <div class="stat">
                 <dt class="stat-label">Certifications</dt>
@@ -383,7 +383,7 @@
           <!-- Intro panel -->
           <aside class="work-panel work-intro">
             <div class="wi-top">
-              <span class="wi-count" aria-hidden="true">06</span>
+              <span class="wi-count" aria-hidden="true">05</span>
               <p class="wi-label">projects built end-to-end</p>
             </div>
             <div class="wi-bottom">
@@ -392,27 +392,87 @@
             </div>
           </aside>
 
-          <!-- 01 AQI -->
+          <!-- 01 Cinepulse -->
           <article class="project" data-project="1">
-            <div class="project-preview pv-aqi" aria-hidden="true">
-              <div class="aqi-card">
-                <div class="aqi-gauge"><div class="aqi-val"><b>142</b><span>AQI</span></div></div>
-                <div class="aqi-info">
-                  <span class="aqi-chip">Moderate</span>
-                  <span class="aqi-city">Pune · Live forecast</span>
-                  <div class="aqi-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="project-preview pv-cinepulse" aria-hidden="true">
+              <div class="cp-shell">
+                <div class="cp-head"><span class="cp-dot"></span><span>AI Match · 98%</span></div>
+                <div class="cp-posters">
+                  <div class="cp-poster p1"><i></i><b>Sci-Fi</b></div>
+                  <div class="cp-poster p2"><i></i><b>Thriller</b></div>
+                  <div class="cp-poster p3"><i></i><b>Drama</b></div>
                 </div>
+                <div class="cp-bar"><span></span></div>
               </div>
-              <span class="pv-tag">Prediction model</span>
+              <span class="pv-tag">AI Recommendations</span>
             </div>
             <div class="project-body">
-              <div class="project-meta"><span class="project-index">01</span><span class="project-cat">Machine Learning · Web App</span></div>
-              <h3>AQI Prediction App</h3>
-              <p class="project-desc">A web app that predicts the Air Quality Index from historical data and live inputs, then explains the result in plain language.</p>
+              <div class="project-meta"><span class="project-index">01</span><span class="project-cat">AI · Machine Learning</span></div>
+              <h3>Cinepulse — AI Movie Recommendation</h3>
+              <p class="project-desc">An AI-powered movie discovery platform that suggests personalized films based on mood, genre preferences, and watch history.</p>
               <ul class="project-points">
-                <li><b>Problem</b><span>Raw pollutant readings are hard for everyday people to interpret.</span></li>
-                <li><b>Approach</b><span>A Python &amp; Django app that runs a prediction model and turns the output into a clear AQI score.</span></li>
-                <li><b>Result</b><span>A simple dashboard that tells you how safe the air is before you step outside.</span></li>
+                <li><b>Problem</b><span>Endless scrolling through streaming catalogs makes picking a good movie frustrating.</span></li>
+                <li><b>Approach</b><span>Built a Python &amp; ML similarity engine paired with a sleek web UI and TMDB metadata.</span></li>
+                <li><b>Result</b><span>Instant, tailored movie recommendations with trailers, ratings, and cast insights.</span></li>
+              </ul>
+              <div class="project-foot">
+                <ul class="tags" aria-label="Tech stack"><li>Python</li><li>Machine Learning</li><li>Flask/Django</li><li>HTML/CSS</li></ul>
+                <a class="project-link" href="https://github.com/KrushnaAdePatil" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 Jeevan Chakra -->
+          <article class="project" data-project="2">
+            <div class="project-preview pv-jeevan" aria-hidden="true">
+              <div class="jc-globe">
+                <span class="jc-ring r1"></span>
+                <span class="jc-ring r2"></span>
+                <span class="jc-core"></span>
+                <span class="jc-pin p1"></span>
+                <span class="jc-pin p2"></span>
+                <span class="jc-pin p3"></span>
+              </div>
+              <div class="jc-badge"><b>195+</b><span>Destinations</span></div>
+              <span class="pv-tag">Explore · Culture · Map</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-index">02</span><span class="project-cat">Web App · Discovery</span></div>
+              <h3>Jeevan Chakra — Discover World</h3>
+              <p class="project-desc">An interactive world-discovery experience for exploring cultures, destinations, geography, and life stories across the globe.</p>
+              <ul class="project-points">
+                <li><b>Problem</b><span>Travel and cultural information is scattered across dense, uninspiring text pages.</span></li>
+                <li><b>Approach</b><span>Designed an engaging visual explorer with interactive region cards, curated facts, and smooth navigation.</span></li>
+                <li><b>Result</b><span>A rich discovery portal that makes learning about countries and heritage effortless.</span></li>
+              </ul>
+              <div class="project-foot">
+                <ul class="tags" aria-label="Tech stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>REST API</li></ul>
+                <a class="project-link" href="https://github.com/KrushnaAdePatil" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 Student Management System -->
+          <article class="project" data-project="3">
+            <div class="project-preview pv-sms" aria-hidden="true">
+              <div class="sms-card">
+                <div class="sms-top"><span>Records · 240</span><span class="sms-pill">Active</span></div>
+                <div class="sms-rows">
+                  <div class="sms-row"><i></i><span></span><b>94%</b></div>
+                  <div class="sms-row"><i></i><span></span><b>88%</b></div>
+                  <div class="sms-row"><i></i><span></span><b>91%</b></div>
+                </div>
+              </div>
+              <span class="pv-tag">CRUD · Attendance · Grades</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-index">03</span><span class="project-cat">Full-Stack · Database</span></div>
+              <h3>Student Management System</h3>
+              <p class="project-desc">A centralized academic portal to manage student profiles, attendance, course enrollments, and grade records cleanly.</p>
+              <ul class="project-points">
+                <li><b>Problem</b><span>Manual spreadsheets make tracking student records, attendance, and grades error-prone.</span></li>
+                <li><b>Approach</b><span>Built a structured CRUD backend with MySQL and role-based views for fast search and updates.</span></li>
+                <li><b>Result</b><span>Reliable record management that cuts administrative lookup time down to seconds.</span></li>
               </ul>
               <div class="project-foot">
                 <ul class="tags" aria-label="Tech stack"><li>Python</li><li>Django</li><li>MySQL</li><li>HTML/CSS</li></ul>
@@ -421,34 +481,8 @@
             </div>
           </article>
 
-          <!-- 02 Weather -->
-          <article class="project" data-project="2">
-            <div class="project-preview pv-weather" aria-hidden="true">
-              <span class="wx-sun"></span>
-              <span class="wx-cloud c1"></span><span class="wx-cloud c2"></span><span class="wx-cloud c3"></span>
-              <div class="wx-rain"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <span class="wx-flash"></span>
-              <div class="wx-readout"><b>24°</b><span>Monsoon · Pune</span></div>
-              <span class="pv-tag">Live conditions</span>
-            </div>
-            <div class="project-body">
-              <div class="project-meta"><span class="project-index">02</span><span class="project-cat">Front-end · Animation</span></div>
-              <h3>Real World Weather App</h3>
-              <p class="project-desc">A weather app where the interface actually feels like the weather outside, instead of just listing numbers.</p>
-              <ul class="project-points">
-                <li><b>Problem</b><span>Most weather apps show figures, not what the day actually feels like.</span></li>
-                <li><b>Approach</b><span>Built animated rain, lightning flashes and seasonal colour palettes driven by live weather data.</span></li>
-                <li><b>Result</b><span>A weather check that's genuinely fun to open, with conditions readable at a glance.</span></li>
-              </ul>
-              <div class="project-foot">
-                <ul class="tags" aria-label="Tech stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Weather API</li></ul>
-                <a class="project-link" href="https://github.com/KrushnaAdePatil" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 03 YouTube Downloader -->
-          <article class="project" data-project="3">
+          <!-- 04 YouTube Downloader -->
+          <article class="project" data-project="4">
             <div class="project-preview pv-yt" aria-hidden="true">
               <div class="yt-card">
                 <div class="yt-thumb"><span class="yt-play"></span><span class="yt-dur">04:12</span></div>
@@ -459,7 +493,7 @@
               <span class="pv-tag">Paste · Pick · Save</span>
             </div>
             <div class="project-body">
-              <div class="project-meta"><span class="project-index">03</span><span class="project-cat">Web App · Utility</span></div>
+              <div class="project-meta"><span class="project-index">04</span><span class="project-cat">Web App · Utility</span></div>
               <h3>YouTube Video Downloader</h3>
               <p class="project-desc">A clean web tool that saves videos from YouTube for offline viewing — no sketchy pop-ups, no extra software.</p>
               <ul class="project-points">
@@ -474,99 +508,30 @@
             </div>
           </article>
 
-          <!-- 04 Portfolio -->
-          <article class="project" data-project="4">
-            <div class="project-preview pv-portfolio" aria-hidden="true">
-              <div class="pf-window">
-                <div class="pf-bar"><i></i><i></i><i></i><span>krushna.dev</span></div>
-                <div class="pf-page">
-                  <span class="pf-orb"></span>
-                  <span class="pf-nav"></span>
-                  <span class="pf-title t1"></span><span class="pf-title t2"></span>
-                  <div class="pf-cards"><i></i><i></i><i></i></div>
+          <!-- 05 Spell Checker App -->
+          <article class="project" data-project="5">
+            <div class="project-preview pv-spell" aria-hidden="true">
+              <div class="sp-editor">
+                <div class="sp-line"><span>“Artficial</span><span class="sp-err">intlligence”</span></div>
+                <div class="sp-suggest">
+                  <span class="sp-chip ok">Artificial</span>
+                  <span class="sp-chip ok">Intelligence</span>
+                  <span class="sp-chip">Intelligent</span>
                 </div>
               </div>
-              <span class="pv-tag">This site</span>
+              <span class="pv-tag">NLP · Edit Distance</span>
             </div>
             <div class="project-body">
-              <div class="project-meta"><span class="project-index">04</span><span class="project-cat">Front-end · Motion</span></div>
-              <h3>Personal Portfolio Website</h3>
-              <p class="project-desc">The site you're on right now — designed and built from scratch to show how I think, not just what I've done.</p>
+              <div class="project-meta"><span class="project-index">05</span><span class="project-cat">NLP · Utility App</span></div>
+              <h3>Spell Checker App</h3>
+              <p class="project-desc">A fast text-correction tool that detects typos in real time and suggests accurate replacements using dictionary matching.</p>
               <ul class="project-points">
-                <li><b>Problem</b><span>A résumé lists what you've done; it doesn't show how you build.</span></li>
-                <li><b>Approach</b><span>A custom motion system, responsive layouts, accessible components and a working contact pipeline.</span></li>
-                <li><b>Result</b><span>One place that tells my story, showcases my work and turns visitors into conversations.</span></li>
+                <li><b>Problem</b><span>Small spelling mistakes slip into notes, emails, and code comments when writing quickly.</span></li>
+                <li><b>Approach</b><span>Implemented edit-distance and dictionary lookup logic in Python with an instant-feedback UI.</span></li>
+                <li><b>Result</b><span>Highlights misspelled words and offers one-click corrections with high accuracy.</span></li>
               </ul>
               <div class="project-foot">
-                <ul class="tags" aria-label="Tech stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GSAP</li></ul>
-                <a class="project-link" href="https://github.com/KrushnaAdePatil" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 05 Snake & Ladder -->
-          <article class="project" data-project="5">
-            <div class="project-preview pv-snake" aria-hidden="true">
-              <div class="sn-board">
-                <svg viewBox="0 0 300 300">
-                  <g stroke="#ffd166" stroke-width="4" stroke-linecap="round" fill="none" transform="translate(64 244) rotate(-58)">
-                    <line x1="0" y1="-11" x2="128" y2="-11"/><line x1="0" y1="11" x2="128" y2="11"/>
-                    <line x1="22" y1="-11" x2="22" y2="11"/><line x1="48" y1="-11" x2="48" y2="11"/><line x1="74" y1="-11" x2="74" y2="11"/><line x1="100" y1="-11" x2="100" y2="11"/>
-                  </g>
-                  <path class="sn-snake" d="M244 66 C 296 92, 276 148, 228 148 S 172 168, 182 208 S 232 248, 200 264" fill="none" stroke="#45e0a0" stroke-width="10" stroke-linecap="round" stroke-dasharray="1 17"/>
-                  <circle cx="244" cy="66" r="11" fill="#45e0a0"/>
-                  <circle cx="240" cy="62" r="2.2" fill="#06121a"/><circle cx="249" cy="62" r="2.2" fill="#06121a"/>
-                  <circle class="sn-token" r="8" fill="#ffffff" stroke="#a78bfa" stroke-width="2.5">
-                    <animateMotion dur="5.5s" repeatCount="indefinite" path="M 46 254 C 90 254 90 200 140 200 S 200 170 200 130 S 240 110 250 52"/>
-                  </circle>
-                </svg>
-              </div>
-              <div class="sn-dice"><i></i><i></i><i></i><i></i><i></i></div>
-              <span class="pv-tag">Roll · Climb · Win</span>
-            </div>
-            <div class="project-body">
-              <div class="project-meta"><span class="project-index">05</span><span class="project-cat">Game · Logic</span></div>
-              <h3>Snake and Ladder App</h3>
-              <p class="project-desc">A digital take on the classic board game, built to sharpen my grip on state, randomness and control flow.</p>
-              <ul class="project-points">
-                <li><b>Problem</b><span>I wanted to practise game logic in a project that's actually fun to play.</span></li>
-                <li><b>Approach</b><span>Built the board, dice rolls, snake and ladder transitions and turn handling from scratch.</span></li>
-                <li><b>Result</b><span>A complete, playable game — and much stronger control over program state.</span></li>
-              </ul>
-              <div class="project-foot">
-                <ul class="tags" aria-label="Tech stack"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
-                <a class="project-link" href="https://github.com/KrushnaAdePatil" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 06 Tic Tac Toe -->
-          <article class="project" data-project="6">
-            <div class="project-preview pv-ttt" aria-hidden="true">
-              <div class="ttt-board">
-                <span class="ttt-cell x win"><svg viewBox="0 0 100 100"><path pathLength="100" d="M28 28 72 72"/><path pathLength="100" d="M72 28 28 72"/></svg></span>
-                <span class="ttt-cell o"><svg viewBox="0 0 100 100"><circle pathLength="100" cx="50" cy="50" r="24"/></svg></span>
-                <span class="ttt-cell x"><svg viewBox="0 0 100 100"><path pathLength="100" d="M28 28 72 72"/><path pathLength="100" d="M72 28 28 72"/></svg></span>
-                <span class="ttt-cell o"><svg viewBox="0 0 100 100"><circle pathLength="100" cx="50" cy="50" r="24"/></svg></span>
-                <span class="ttt-cell x win"><svg viewBox="0 0 100 100"><path pathLength="100" d="M28 28 72 72"/><path pathLength="100" d="M72 28 28 72"/></svg></span>
-                <span class="ttt-cell o"><svg viewBox="0 0 100 100"><circle pathLength="100" cx="50" cy="50" r="24"/></svg></span>
-                <span class="ttt-cell x win"><svg viewBox="0 0 100 100"><path pathLength="100" d="M28 28 72 72"/><path pathLength="100" d="M72 28 28 72"/></svg></span>
-                <span class="ttt-cell o"><svg viewBox="0 0 100 100"><circle pathLength="100" cx="50" cy="50" r="24"/></svg></span>
-                <span class="ttt-cell x win"><svg viewBox="0 0 100 100"><path pathLength="100" d="M28 28 72 72"/><path pathLength="100" d="M72 28 28 72"/></svg></span>
-              </div>
-              <span class="pv-tag">X wins!</span>
-            </div>
-            <div class="project-body">
-              <div class="project-meta"><span class="project-index">06</span><span class="project-cat">Game · Front-end</span></div>
-              <h3>Tic Tac Toe Game</h3>
-              <p class="project-desc">The classic X and O game rebuilt in vanilla JavaScript — small, fast and instantly playable on any device.</p>
-              <ul class="project-points">
-                <li><b>Problem</b><span>It's the perfect small project for turning pure logic into something interactive.</span></li>
-                <li><b>Approach</b><span>A 3×3 board with win detection, draw handling, score tracking and a one-tap replay built from scratch.</span></li>
-                <li><b>Result</b><span>A lightweight, responsive game with zero dependencies that loads instantly.</span></li>
-              </ul>
-              <div class="project-foot">
-                <ul class="tags" aria-label="Tech stack"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                <ul class="tags" aria-label="Tech stack"><li>Python</li><li>NLP</li><li>JavaScript</li><li>HTML/CSS</li></ul>
                 <a class="project-link" href="https://github.com/KrushnaAdePatil" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
               </div>
             </div>
