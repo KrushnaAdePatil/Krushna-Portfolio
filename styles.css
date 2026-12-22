@@ -1050,6 +1050,87 @@ html.has-cursor .cursor-ring {
   100% { background: rgba(255, 255, 255, .045); box-shadow: none; }
 }
 
+/* Cinepulse · AI Movie Recommendation */
+.pv-cinepulse { background: radial-gradient(120% 100% at 15% 0%, #3b1235 0%, #150e28 52%, #090a14 100%); }
+.cp-shell {
+  width: min(86%, 290px); padding: 14px 16px; border-radius: 18px;
+  background: rgba(255, 255, 255, .055); border: 1px solid rgba(255, 255, 255, .11);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .4); display: grid; gap: 12px;
+}
+.cp-head { display: flex; align-items: center; gap: 8px; font: 600 .66rem/1 var(--font-mono); color: #f9a8d4; letter-spacing: .06em; text-transform: uppercase; }
+.cp-dot { width: 8px; height: 8px; border-radius: 50%; background: #45e0a0; box-shadow: 0 0 10px #45e0a0; }
+.cp-posters { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.cp-poster {
+  aspect-ratio: 3 / 4; border-radius: 10px; padding: 8px;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  border: 1px solid rgba(255, 255, 255, .14); position: relative; overflow: hidden;
+}
+.cp-poster.p1 { background: linear-gradient(160deg, #4f46e5, #0f172a); }
+.cp-poster.p2 { background: linear-gradient(160deg, #ec4899, #1e1b4b); transform: translateY(-4px); }
+.cp-poster.p3 { background: linear-gradient(160deg, #06b6d4, #0f172a); }
+.cp-poster i { width: 22px; height: 4px; border-radius: 4px; background: rgba(255, 255, 255, .55); margin-bottom: 5px; }
+.cp-poster b { font: 600 .6rem/1 var(--font-mono); color: #fff; }
+.cp-bar { height: 5px; border-radius: 99px; background: rgba(255, 255, 255, .1); overflow: hidden; }
+.cp-bar span { display: block; width: 76%; height: 100%; border-radius: 99px; background: linear-gradient(90deg, #f472b6, #818cf8); }
+
+/* Jeevan Chakra · Discover World */
+.pv-jeevan { background: radial-gradient(120% 100% at 80% 0%, #0e3b43 0%, #0b192c 55%, #070b14 100%); }
+.jc-globe { position: relative; width: 146px; height: 146px; display: grid; place-items: center; }
+.jc-core {
+  width: 96px; height: 96px; border-radius: 50%;
+  background: radial-gradient(circle at 32% 30%, #38bdf8, #1d4ed8 55%, #0b132b 100%);
+  box-shadow: inset -12px -12px 24px rgba(0, 0, 0, .45), 0 0 40px rgba(56, 189, 248, .28);
+}
+.jc-ring { position: absolute; inset: 4px; border-radius: 50%; border: 1px dashed rgba(125, 211, 252, .35); animation: spinSlow 18s linear infinite; }
+.jc-ring.r2 { inset: 16px; border-style: solid; border-color: rgba(69, 224, 160, .28); animation-direction: reverse; }
+.jc-pin { position: absolute; width: 9px; height: 9px; border-radius: 50%; background: #45e0a0; box-shadow: 0 0 12px #45e0a0; }
+.jc-pin.p1 { top: 28px; left: 46px; }
+.jc-pin.p2 { top: 64px; right: 26px; background: #ffd166; box-shadow: 0 0 12px #ffd166; }
+.jc-pin.p3 { bottom: 32px; left: 62px; background: #ff7ac6; box-shadow: 0 0 12px #ff7ac6; }
+.jc-badge {
+  position: absolute; right: 16px; top: 16px; padding: 8px 12px; border-radius: 12px;
+  background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .12);
+  text-align: right; color: #fff; line-height: 1.1;
+}
+.jc-badge b { display: block; font: 700 .95rem/1 var(--font-display); }
+.jc-badge span { font: 500 .56rem/1 var(--font-mono); color: #9fb3c8; text-transform: uppercase; }
+
+/* Student Management System */
+.pv-sms { background: radial-gradient(120% 100% at 20% 10%, #15354f 0%, #0d1629 55%, #070a13 100%); }
+.sms-card {
+  width: min(86%, 280px); padding: 14px 16px; border-radius: 18px;
+  background: rgba(255, 255, 255, .055); border: 1px solid rgba(255, 255, 255, .11);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .4); display: grid; gap: 10px;
+}
+.sms-top { display: flex; align-items: center; justify-content: space-between; font: 600 .66rem/1 var(--font-mono); color: #9fb3c8; }
+.sms-pill { padding: 4px 8px; border-radius: 999px; background: rgba(69, 224, 160, .15); color: #45e0a0; }
+.sms-rows { display: grid; gap: 8px; }
+.sms-row {
+  display: grid; grid-template-columns: 18px 1fr auto; align-items: center; gap: 10px;
+  padding: 8px 10px; border-radius: 10px; background: rgba(255, 255, 255, .04);
+}
+.sms-row i { width: 18px; height: 18px; border-radius: 50%; background: linear-gradient(135deg, #60a5fa, #a78bfa); }
+.sms-row span { height: 7px; border-radius: 99px; background: rgba(255, 255, 255, .2); width: 78%; }
+.sms-row b { font: 600 .68rem/1 var(--font-mono); color: #7dd3fc; }
+
+/* Spell Checker App */
+.pv-spell { background: radial-gradient(120% 100% at 80% 10%, #261b47 0%, #111328 55%, #070912 100%); }
+.sp-editor {
+  width: min(86%, 290px); padding: 16px; border-radius: 18px;
+  background: rgba(255, 255, 255, .055); border: 1px solid rgba(255, 255, 255, .11);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .4); display: grid; gap: 14px;
+}
+.sp-line { display: flex; flex-wrap: wrap; gap: 6px; font: 600 .92rem/1.3 var(--font-display); color: #fff; }
+.sp-err {
+  text-decoration: underline wavy #ff6b8b; text-underline-offset: 4px; color: #ffb4c4;
+}
+.sp-suggest { display: flex; flex-wrap: wrap; gap: 6px; }
+.sp-chip {
+  padding: 5px 10px; border-radius: 999px; font: 600 .64rem/1 var(--font-mono);
+  background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .14); color: #cbd5e1;
+}
+.sp-chip.ok { background: rgba(69, 224, 160, .14); border-color: rgba(69, 224, 160, .4); color: #45e0a0; }
+
 /* ---------- 12. Process ---------- */
 .process-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
 .step {
